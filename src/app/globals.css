@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #e50914;
+  --color-brand-hover: #f40612;
+  --color-surface: #0a0a0a;
+  --color-surface-elevated: #141414;
+  --color-surface-card: #18181b;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0a0a0a;
+    color: #f4f4f5;
+  }
+
+  body {
+    background-color: #0a0a0a;
+    color: #f4f4f5;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar hiding for horizontal movie carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
